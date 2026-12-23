@@ -1,92 +1,45 @@
-<div align="center">
+# Furqan Haider
 
-# Hi, I'm Furqan Haider 👋
+**Full-stack development · Applied AI · Cybersecurity**
 
-### Cybersecurity | SOC & SIEM | Digital Forensics | AI/ML for Security
+[Portfolio](https://furqan12343.github.io/) · [Resume (PDF)](https://furqan12343.github.io/Furqan_Haider_Resume.pdf) · [Email](mailto:furqanh375@gmail.com) · [GitHub](https://github.com/furqan12343)
 
-<p>
-  <a href="https://github.com/furqan12343">GitHub</a> •
-  <a href="mailto:furqanh375@gmail.com">Email</a>
-</p>
+I’m a final-year Cyber Security student at FAST-NUCES Islamabad, based in Rawalpindi, Pakistan. I build web applications with React, Node.js and Python, train machine learning models and automate work for security analysts. I’m open to remote internships in software development, AI, business automation and cybersecurity.
 
-</div>
+## Featured projects
 
----
+| Project | What it does | Tools |
+| --- | --- | --- |
+| [YOU Travel](https://github.com/furqan12343/You-Travel-Webiste) | A booking platform I co-developed for tours in Pakistan. Travelers can request trips and use AI chat. Staff can track bookings, customer messages and revenue. | React, Express, Node.js, MongoDB, Hugging Face API |
+| [MALGUARD-X](https://github.com/furqan12343/MALGUARD-X-AutoML-Malware-Classification) | Our static malware classifier reached **96.22% accuracy on 200,000 EMBER-2018 test samples**. [View the test results](https://github.com/furqan12343/MALGUARD-X-AutoML-Malware-Classification/blob/main/reports/paper_test_metrics.json). | Python, PyTorch, TensorFlow, Optuna |
+| [Secure Document Exchange](https://github.com/furqan12343/Secure_legal_Document_Sharing_Portal) | I built a portal where lawyers approve access to individual case files. Administrators manage accounts without reading the documents. | React, FastAPI, SQLite, SQLAlchemy, JWT |
 
-## About Me
-
-I'm a Cybersecurity student at **FAST-NUCES, Islamabad**, interested in building practical security solutions and understanding how systems can be protected against real-world threats.
-
-My areas of interest include **Security Operations, SIEM Engineering, Threat Detection, Digital Forensics, Malware Analysis, and AI/ML for Cybersecurity**. I also enjoy developing secure applications and automating security workflows with Python.
-
-- 🎓 BS Cybersecurity — FAST-NUCES Islamabad
-- 🛡️ Experience across information security, digital forensics, and SIEM engineering
-- 🔍 Interested in SOC operations, incident analysis, threat detection, and forensic investigations
-- 🤖 Exploring the use of AI/ML and automation in cybersecurity
-- 🌱 Always learning and building hands-on projects
-
-## Technical Skills
-
-| Area | Skills & Tools |
-|---|---|
-| Programming | Python, C/C++, JavaScript, SQL |
-| Cybersecurity | SIEM, Security Monitoring, Threat Detection, Incident Analysis, Malware Analysis |
-| Digital Forensics | Autopsy, FTK Imager, Volatility, Belkasoft tools |
-| Security Tools | Wazuh, Burp Suite, OWASP ZAP, Wireshark, IDA Pro |
-| Development | FastAPI, React, Flask, MERN Stack |
-| AI / Machine Learning | AutoML, Neural Networks, CNNs, Model Training & Evaluation |
-| Environments | Windows, Linux, VMware |
-
-## Featured Projects
-
-### 🧠 MALGUARD-X — AI-Based Malware Analysis
-An AI-assisted malware analysis project combining static and dynamic analysis approaches. It uses machine learning for PE-file classification and supports analysis reports.
-
-### 🔐 Secure Legal Document Exchange Portal
-A secure document exchange application built with FastAPI and React, featuring role-based access control, JWT authentication, bcrypt password hashing, and AES-256-GCM encryption.
-
-### 🕵️ NTFS MFT Forensic Recovery Tool
-A digital forensics project focused on examining NTFS Master File Table records to support file-system investigation and recovery workflows.
-
-### 🖼️ Steganography Tool
-A tool developed during my Digital Forensics internship at National CERT, focused on steganography-related analysis and functionality.
-
-### 🏢 Kavelon — GRC Risk Assessment Tool
-Contributed to a Governance, Risk, and Compliance tool designed to support organizational risk assessment and related workflows.
-
-> Visit my repositories for source code, implementation details, and project updates.
+[Explore all seven projects](https://furqan12343.github.io/#work), including IRIS incident automation, Kavelon, file recovery and digital forensics.
 
 ## Experience
 
-- **SIEM Engineer — Cydea Tech**  
-  Worked with Wazuh SIEM and contributed to an IRIS incident-enrichment module for the SOC workflow.
+- **Database Lab Demonstrator · FAST-NUCES Islamabad**
+  I lead weekly undergraduate database labs and help students debug SQL queries.
+- **Information Security Intern · HBL Microfinance Bank**
+  I helped develop and deploy Kavelon, a risk assessment tool for the bank’s governance, risk and compliance analysts.
+- **Digital Forensics Intern · National CERT Pakistan**
+  I built a Python steganography utility during a remote internship with the Labs Directorate.
+- **SIEM Engineer · CYdea Tech**
+  I deployed an IRIS module that brings Wazuh alert details into the case records analysts use during investigations.
 
-- **Information Security Intern — HBL Microfinance Bank**  
-  Gained exposure to information security functions, including SOC, NOC, Application Security, and GRC.
+## Technical skills
 
-- **Digital Forensics Intern — National CERT (PKCERT)**  
-  Worked on a steganography tool as part of the Digital Forensics internship.
+| Area | Skills and tools |
+| --- | --- |
+| Full-stack development | React, JavaScript, Node.js, Express, FastAPI, Flask, REST APIs |
+| AI and machine learning | PyTorch, TensorFlow, scikit-learn, AutoML, model evaluation, Hugging Face API |
+| Data and automation | Python, SQL, SQLite, MongoDB, SQLAlchemy, automated reporting |
+| Cybersecurity | Application security, role-based access, risk assessment, Wazuh, IRIS, Wireshark |
+| Systems and forensics | C/C++, Git, Linux, Windows, Autopsy, Volatility, FTK Imager |
 
-- **Lab Demonstrator — Database Lab, FAST-NUCES**  
-  Supporting students with database laboratory work and practical learning.
+## Certifications and achievements
 
-## Certifications & Achievements
-
-- Belkasoft Forensics
-- Certified Cybersecurity Entry-level Professional (CCEP)
+- CCEP
+- Windows Forensics with Belkasoft
 - The Absolute Guide to MITRE ATT&CK
-- Top 10 — NASCON Capture the Flag (CTF)
-
-## Let's Connect
-
-I'm interested in connecting with people working in cybersecurity, security operations, digital forensics, and AI-driven security.
-
-- **Email:** furqanh375@gmail.com
-- **GitHub:** https://github.com/furqan12343
-- **Location:** Rawalpindi, Pakistan
-
----
-
-<div align="center">
-  <i>Learn continuously. Build practically. Secure intelligently.</i>
-</div>
+- Top 10 at NASCON CTF, FAST-NUCES
